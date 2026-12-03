@@ -2,6 +2,12 @@
 
 <div align="center">
 
+<a href="https://sentineldns.net">
+  <img src="./assets/hero-noc.svg" alt="Sentinel DNS — Carrier-Grade Recursive DNS" width="100%" />
+</a>
+
+<br/>
+
 [![Website](https://img.shields.io/badge/Site%20Oficial-sentineldns.net-38bdf8?style=for-the-badge&logo=globe&logoColor=white)](https://sentineldns.net)
 [![Live Network](https://img.shields.io/badge/Rede%20Global-18%20PoPs%20Anycast-10b981?style=for-the-badge&logo=cloudflare&logoColor=white)](https://sentineldns.net/rede)
 [![Rocky Linux](https://img.shields.io/badge/Rocky%20Linux-9.7%20%7C%2010.2-10b981?style=for-the-badge&logo=rockylinux&logoColor=white)](https://sentineldns.net/download)
@@ -13,8 +19,6 @@
 *Carrier-Grade Recursive DNS Appliance with Threat Intelligence, Anycast BGP, RPZ, DoH/DoT, and automated ANATEL compliance.*
 
 [📥 Baixar ISO Oficial](https://sentineldns.net/download) • [📖 Documentação](https://sentineldns.net/docs) • [🌐 Mapa da Rede](https://sentineldns.net/rede) • [📊 Benchmarks](https://sentineldns.net/benchmarks) • [💰 Planos](https://sentineldns.net/precos)
-
-![Sentinel DNS Banner](https://sentineldns.net/banner-v2.webp)
 
 </div>
 
@@ -66,13 +70,20 @@ flowchart LR
 
 ## 📸 Interface NOC
 
-<div align="center">
-
-| Dashboard NOC & Telemetria | Visão Global & Ameaças em Tempo Real |
-|---|---|
-| ![Dashboard NOC](https://sentineldns.net/screen1-real.webp) | ![Tráfego Global](https://sentineldns.net/screen2-real.webp) |
-
-</div>
+<table align="center">
+  <tr>
+    <th align="center">Dashboard NOC &amp; Telemetria</th>
+    <th align="center">Visão Global &amp; Ameaças em Tempo Real</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devairfernandes/dns.sentineldns/main/screen1-real.png" alt="Dashboard NOC Sentinel DNS" width="100%" />
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devairfernandes/dns.sentineldns/main/screen2-real.png" alt="Visão Global de Ameaças Sentinel DNS" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
