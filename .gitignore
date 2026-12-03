@@ -134,6 +134,18 @@ TempLanding2/
 # Relatórios e arquivos de análise
 *.md
 !README.md
+!INSTALL.md
+!SECURITY.md
+!CHANGELOG.md
+!.github/ISSUE_TEMPLATE/*.md
+
+# Proteção absoluta do código proprietário e landing (NUNCA subir no GitHub público)
+backend/
+frontend/
+Sentinel_Landing/
+backups/
+*.jsc
+version-global.json
 client_data_key_fix_report.md
 comparativo_performance_update_report.md
 home_nav_and_performance_fix_report.md

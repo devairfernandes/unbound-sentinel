@@ -1,21 +1,23 @@
-# 📦 Instalação do Unbound Sentinel
+# 📦 Instalação do Sentinel DNS
 
-## ⚠️ Instalação exclusiva via ISO Oficial
+## ⚠️ Distribuição Exclusiva via ISO Oficial
 
-O Unbound Sentinel **não possui instalação manual pública**.
+O **Sentinel DNS** não possui instalação manual pública via `git clone`.
 
-A distribuição é feita exclusivamente através de uma **ISO customizada** baseada em Rocky Linux 9.7, com todo o ambiente pré-configurado e otimizado.
+A distribuição é feita exclusivamente através da **ISO Oficial autoinstalável** (baseada em **Rocky Linux 9.7 LTS** e **Rocky Linux 10.2**, disponível nas edições **Brasil** e **Global Edition**), já pré-configurada com Unbound otimizado, Valkey/Redis, DNSSEC, Firewalld e Painel NOC.
 
-## Como obter
+## Como baixar
 
-Entre em contato para adquirir sua licença e receber o link da ISO oficial:
+Acesse o portal oficial para baixar a ISO e consultar o guia passo a passo:
 
-📧 **Email:** comercial@sentineldns.uk
+- 📥 **Download Oficial:** [https://sentineldns.net/download](https://sentineldns.net/download)
+- 📖 **Guia de Instalação Rápida:** [https://sentineldns.net/docs/instalacao-rapida](https://sentineldns.net/docs/instalacao-rapida)
+- 📧 **Suporte / Comercial:** `dnssentinel@sentineldns.net`
 
-## Para clientes existentes
+## Atualizações para clientes existentes
 
-Se você já possui o Sentinel instalado e precisa atualizar, utilize o botão de **Atualização OTA** dentro do próprio painel, ou entre em contato com o suporte.
+Se você já possui um appliance **Sentinel DNS** instalado, utilize o botão **Verificar Atualizações / OTA** diretamente no painel web (menu **Sobre o Sistema**) para receber novas versões sem reinstalar a ISO.
 
 ---
 
-*© 2024–2026 Devair Fernandes. Todos os direitos reservados.*
+*© 2024–2026 Sentinel DNS. Todos os direitos reservados.*
