@@ -34,7 +34,25 @@ Projetado especificamente para **Provedores de Internet (ISPs)**, ASNs e datacen
 
 ---
 
+## 🧠 Arquitetura Carrier-Grade
+
+```mermaid
+flowchart LR
+    ISP["🌐 Assinantes ISP / ASN"] --> RRL["🛡️ Firewall & RRL Guard"]
+    RRL --> ENGINE["⚡ Unbound + Valkey L1/L2"]
+    ENGINE --> RPZ["🔒 RPZ Threat Intel & AnaBlock ANATEL"]
+    RPZ --> ROOT["🌍 Hyperlocal Root RFC 7706 / Anycast BGP"]
+    ENGINE -. Telemetria Live .-> NOC["🎛️ Painel NOC 3D & OTA"]
+```
+
+---
+
 ## 📊 Benchmarks de Desempenho (`dnsperf`)
+
+<div align="center">
+  <img src="./assets/benchmark-qps.svg" alt="Sentinel DNS 50.200 QPS Benchmark" width="100%" />
+</div>
+
 
 | Solução DNS | Throughput Sustentado | Ganho do Sentinel DNS |
 |---|---:|---:|
